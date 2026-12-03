@@ -58,9 +58,9 @@ export const studentGuides: StudentGuide[] = [
   {
     slug: "student-jobs-finland",
     title: "Best Jobs for International Students",
-    metaTitle: "Jobs for International Students in Finland 2026 — Verified Pay",
+    metaTitle: "Student Jobs in Finland 2026: Pay from €11.33/h",
     description:
-      "Popular part-time jobs for international students in Finland: cleaning, restaurant service, food delivery, logistics, verified hourly TES wages, and no-Finnish roles.",
+      "Cleaning from €11.33/h (€1,824/month) and restaurants from €11.97/h (€1,903/month). Student term-time work averages up to 30 hours/week. Gross TES pay, not net.",
     h1: "Best Part-Time Jobs for International Students in Finland",
     summary:
       "Many international students in Finland work part-time in sectors where English is widely accepted or language requirements are minimal. Explore common sectors, verified pay baselines, and practical entry routes.",
@@ -73,7 +73,7 @@ export const studentGuides: StudentGuide[] = [
         sourceName: "PAM — Property Services Collective Agreement",
         sourceUrl: "https://www.pam.fi/tes/kiinteistopalvelualan-tyoehtosopimus/",
         keyItems: [
-          "Verified Base Hourly Pay: Starts at €11.33 (Trainee) to €12.59+ (Grade 2).",
+          "Verified base hourly pay from 1 August 2026 to 30 June 2027: €11.33/h trainee (€1,824/month) through €17.90/h grade 10 (€2,882/month). Grade 2 is €12.59/h (€2,027/month).",
           "Evening & Night Additions: €0.73/h evening supplement and €1.36/h night supplement.",
           "Language Requirements: Basic English is sufficient for most commercial cleaning roles.",
         ],
@@ -82,7 +82,7 @@ export const studentGuides: StudentGuide[] = [
         heading: "Hospitality & Restaurant Service (PAM MaRa TES)",
         body: "Dishwashing (tiskari), kitchen assistance (keittiöapulainen), and waiting staff (tarjoilija) in international restaurants and cafes provide flexible evening and weekend shifts.",
         keyItems: [
-          "Verified Base Hourly Pay: €11.64 (Grade 1) to €12.70+ (Grade 2).",
+          "Verified base hourly pay from 1 June 2026: €11.97/h (pay group 1, 0–2 years, €1,903/month) through €15.43/h (pay group 5, over 10 years, €2,453/month).",
           "Shift Supplements: €1.40/h evening supplement and €2.37/h night supplement.",
           "Sunday Pay: +100% statutory pay supplement for all Sunday shifts.",
           "Certification: A Hygiene Passport (Hygieniapassi) is required after 3 months of handling unpackaged food.",

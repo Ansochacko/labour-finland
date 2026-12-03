@@ -81,6 +81,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.4,
     },
+    {
+      url: `${SITE.url}/llms.txt`,
+      lastModified: currentDate,
+      changeFrequency: "weekly",
+      priority: 0.4,
+    },
   ];
 
   const occupationRoutes: MetadataRoute.Sitemap = activeOccupations().map((occupation) => ({

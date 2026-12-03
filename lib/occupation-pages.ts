@@ -1,3 +1,5 @@
+import { prioritySeo } from "@/lib/direct-answers";
+
 export type PageCopy = {
   title: string;
   description: string;
@@ -9,9 +11,9 @@ export type PageCopy = {
 
 const pages: Record<string, PageCopy> = {
   cleaner: {
-    title: "Cleaner Salary in Finland 2026 (Siivooja) | TES Pay Scale",
+    title: "Cleaner Salary in Finland 2026: €11.33 to €17.90/h",
     description:
-      "Sourced Property Services (PAM) TES wage scale for cleaners in Finland, job grades 1–6, experience supplements, and official Statistics Finland 2024 earnings.",
+      "€11.33–€17.90/h (€1,824–€2,882/month) on the Property Services TES. Grade 2 is €12.59/h. Evening +€0.73/h, night +€1.36/h. Gross, not take-home.",
     h1: "Cleaner Salary in Finland (Siivooja)",
     intro:
       "Cleaner pay in Finland is governed by collective agreements rather than a single statutory minimum wage. In the private sector, cleaning roles (siivooja) generally follow the Property Services Collective Agreement (Kiinteistöpalvelualan TES), negotiated between PAM and Real Estate Employers.",
@@ -25,9 +27,9 @@ const pages: Record<string, PageCopy> = {
     ],
   },
   "restaurant-worker": {
-    title: "Restaurant Worker Salary in Finland 2026 | Hospitality TES",
+    title: "Restaurant Worker Salary in Finland 2026: €11.97/h+",
     description:
-      "Hotel, Restaurant and Leisure Industry (PAM) collective-agreement wage scale for restaurant workers in Finland: pay groups, experience tiers, and shift pay.",
+      "€11.97–€15.43/h (€1,903–€2,453/month) on the hospitality TES from 1 June 2026. Evening +€1.40/h, night +€2.37/h, Sunday +100%. Gross, not net.",
     h1: "Restaurant Worker Salary in Finland",
     intro:
       "Restaurant work in Finland (ravintolatyöntekijä) is covered by the Hotel, Restaurant and Leisure Industry Collective Agreement (Matkailu-, ravintola- ja vapaa-ajan palveluita koskeva TES) negotiated by PAM and the Finnish Hospitality Association (MaRa).",
@@ -217,9 +219,9 @@ const pages: Record<string, PageCopy> = {
     ],
   },
   "practical-nurse": {
-    title: "Practical Nurse Salary in Finland 2026 (Lähihoitaja)",
+    title: "Practical Nurse Salary in Finland 2026: from €13.20/h",
     description:
-      "Practical nurse wages in Finland: Private Social Services TES scale, public sector wellbeing services county scales, and Statistics Finland 2024 earnings.",
+      "€13.20–€29.23/h gross. Private social services TES, Other Finland, from 1 September 2026. Job title does not set the class. Not capital-region or public-sector pay.",
     h1: "Practical Nurse Salary in Finland (Lähihoitaja)",
     intro:
       "Practical nurse pay in Finland (lähihoitaja) depends on whether employment is in the private sector (e.g. private care homes, home services) or the public sector (Wellbeing Services Counties / Hyvinvointialueet).",
@@ -364,7 +366,8 @@ const pages: Record<string, PageCopy> = {
 
 export function occupationPageCopy(id: string): PageCopy {
   const copy = pages[id];
-  if (copy) return copy;
+  const seo = prioritySeo(id);
+  if (copy) return seo ? { ...copy, title: seo.title, description: seo.description } : copy;
   return {
     title: "Wage Information in Finland 2026 | Labour Finland",
     description:
