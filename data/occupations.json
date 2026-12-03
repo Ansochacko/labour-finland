@@ -241,6 +241,72 @@
         "title": "Software developer pay information",
         "body": "Labour Finland has not identified one verified collective-agreement minimum that can safely be applied to all software developer jobs. An average or median salary, if published later, would be labelled as such and would not be shown as a collective-agreement wage."
       }
+    },
+    {
+      "id": "barista",
+      "name": "Barista",
+      "slug": "barista",
+      "aliases": ["kahvilatyöntekijä", "cafe worker", "coffee shop worker"],
+      "sector": "hotel-restaurant-leisure",
+      "directory_group": "hospitality-restaurants",
+      "status": "ACTIVE",
+      "popular": true,
+      "requires_classification": true,
+      "question_flow": ["hospitality-pay-group", "hospitality-experience"]
+    },
+    {
+      "id": "bus-driver",
+      "name": "Bus driver",
+      "slug": "bus-driver",
+      "aliases": ["linja-autonkuljettaja", "coach driver"],
+      "sector": "bus-transport",
+      "directory_group": "transport",
+      "status": "ACTIVE",
+      "popular": true,
+      "requires_classification": true,
+      "question_flow": ["bus-region", "bus-experience"]
+    },
+    {
+      "id": "truck-driver",
+      "name": "Truck driver",
+      "slug": "truck-driver",
+      "aliases": ["kuorma-autonkuljettaja", "lorry driver", "hgv driver"],
+      "sector": "road-freight",
+      "directory_group": "transport",
+      "status": "ACTIVE",
+      "popular": true,
+      "requires_classification": true,
+      "question_flow": ["truck-vehicle", "truck-experience"]
+    },
+    {
+      "id": "electrician",
+      "name": "Electrician",
+      "slug": "electrician",
+      "aliases": ["sähköasentaja", "electrical installer"],
+      "sector": "electrical-installation",
+      "directory_group": "construction",
+      "status": "ACTIVE",
+      "popular": true,
+      "requires_classification": true,
+      "question_flow": ["electrician-pay-group"]
+    },
+    {
+      "id": "care-assistant",
+      "name": "Care assistant",
+      "slug": "care-assistant",
+      "aliases": ["hoiva-avustaja", "care aide"],
+      "sector": "social-care",
+      "directory_group": "health-social-care",
+      "status": "ACTIVE",
+      "popular": true,
+      "requires_classification": true,
+      "question_flow": ["care-assistant-sector", "care-assistant-region", "social-pay-class", "social-experience"],
+      "preparing": {
+        "title": "Care assistant wage information",
+        "body": "Labour Finland publishes the private social services group B minimum (G18B) for Other Finland only. That table is not a practical-nurse scale, and it is not used for the capital region or for public-sector care work.",
+        "source_name": "Tehy — private social services collective agreement",
+        "source_url": "https://www.tehy.fi/fi/tyoelamaopas/tyoehtosopimukset/sostes-yksityisen-sosiaalipalvelualan-tyoehtosopimus"
+      }
     }
   ]
 }

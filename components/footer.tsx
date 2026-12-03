@@ -49,11 +49,15 @@ export function Footer() {
               title="Wages"
               links={[
                 ["Wage Directory", "/wages"],
+                ["Bus Driver", "/wages/bus-driver-salary-finland"],
+                ["Truck Driver", "/wages/truck-driver-salary-finland"],
+                ["Electrician", "/wages/electrician-salary-finland"],
+                ["Care Assistant", "/wages/care-assistant-salary-finland"],
+                ["Barista", "/wages/barista-salary-finland"],
                 ["Cleaner Salary", "/wages/cleaner-salary-finland"],
                 ["Restaurant Worker", "/wages/restaurant-worker-salary-finland"],
                 ["Retail Salesperson", "/wages/retail-salesperson-salary-finland"],
                 ["Practical Nurse", "/wages/practical-nurse-salary-finland"],
-                ["Software Developer", "/wages/software-developer-salary-finland"],
               ]}
             />
             <FooterGroup
@@ -90,6 +94,39 @@ export function Footer() {
           </div>
         </div>
 
+        <div className="mt-12 border-t border-line pt-8">
+          <h2 className="font-serif text-sm font-semibold text-on-surface">Labour network</h2>
+          <p className="mt-2 max-w-xl text-xs leading-relaxed text-on-surface-variant">
+            Independent sister sites with the same sourced approach to wages and working life.
+          </p>
+          <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+            <li>
+              <a
+                href="https://laboureurope.com"
+                className="text-on-surface-variant no-underline hover:text-primary-container"
+              >
+                Labour Europe
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://labourswitzerland.com"
+                className="text-on-surface-variant no-underline hover:text-primary-container"
+              >
+                Labour Switzerland
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://labouraustralia.com"
+                className="text-on-surface-variant no-underline hover:text-primary-container"
+              >
+                Labour Australia
+              </a>
+            </li>
+          </ul>
+        </div>
+
         {/* Disclaimer Note */}
         <div className="mt-12 rounded-xl border border-line bg-surface-container-lowest/80 p-4 text-xs leading-relaxed text-on-surface-variant">
           <strong className="text-on-surface font-semibold">Important note: </strong>
@@ -114,6 +151,10 @@ export function Footer() {
             <span className="text-outline">•</span>
             <Link href="/contact" className="hover:text-primary-container transition-colors no-underline">
               Contact
+            </Link>
+            <span className="text-outline">•</span>
+            <Link href="/advertise" className="hover:text-primary-container transition-colors no-underline">
+              Advertise
             </Link>
           </div>
         </div>

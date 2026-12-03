@@ -264,6 +264,86 @@ const pages: Record<string, PageCopy> = {
       "Overtime rules are governed by the Finnish Working Hours Act and sector TES.",
     ],
   },
+  barista: {
+    title: "Barista Salary in Finland 2026 | Hospitality TES",
+    description:
+      "Barista wages in Finland from the PAM Hotel, Restaurant and Leisure Industry collective agreement. Pay groups, experience stages, and shift supplements — a job title does not pick the grade.",
+    h1: "Barista Salary in Finland",
+    intro:
+      "Cafe and coffee-bar work in Finland generally follows the Hotel, Restaurant and Leisure Industry Collective Agreement (PAM and MaRa), the same agreement used for restaurant, kitchen, and hotel employees. The job title barista does not by itself select a pay group.",
+    context:
+      "The verified table below is the employee wage scale effective 1 June 2026. Pay groups and experience stages (0–2 years, over 2, over 5, and over 10 years) come from the agreement. Evening supplement €1.40/h and night supplement €2.37/h can apply on top when the agreement's conditions are met. They are not included in the scale amounts.",
+    keyPoints: [
+      "Same verified hospitality TES table as restaurant workers, cooks, and hotel staff.",
+      "Pay group is based on the work, not on the word barista.",
+      "Evening (€1.40/h) and night (€2.37/h) supplements are separate from the scale.",
+      "Sunday work follows the statutory 100% Sunday increase under the Working Hours Act.",
+    ],
+  },
+  "bus-driver": {
+    title: "Bus Driver Salary in Finland 2026 | AKT TES Pay Scale",
+    description:
+      "Bus driver wages in Finland from the AKT linja-autohenkilökunnan TES: national, HSL, and Turku tables by years of service, valid from 1 June 2026.",
+    h1: "Bus Driver Salary in Finland (Linja-autonkuljettaja)",
+    intro:
+      "Bus drivers (linja-autonkuljettaja) in Finland are covered by the generally binding Bus Personnel Collective Agreement between Autoliikenteen Työnantajaliitto and AKT. The hourly table depends on years of qualifying service and on whether a local contract-traffic annex applies.",
+    context:
+      "The rows below are the 1 June 2026 hourly table wages. Each agreement row also publishes a 2-week amount for 80 hours. That 2-week figure is not a monthly salary, so it is not shown in the monthly column. The national table is not interchangeable with the HSL or Turku (Föli) contract-traffic annexes. On the national table, evening hours 18:00–22:00 can add 15% of the table wage and night hours 22:00–06:00 can add 20%. The HSL and Turku annexes replace those rules, including a 30% night addition.",
+    keyPoints: [
+      "National scale from 1 June 2026 starts at €16.69/h for under 4 years of service.",
+      "HSL contract traffic and Turku contract traffic are separate annexes.",
+      "Service bands are under 4, 4–8, 8–12, and over 12 years. Named vocational qualifications can add service under the agreement.",
+      "A later table dated 1 June 2027 is in the same agreement and is not published in these rows.",
+    ],
+  },
+  "truck-driver": {
+    title: "Truck Driver Salary in Finland 2026 | AKT Road Freight TES",
+    description:
+      "Truck driver wages in Finland from the AKT kuorma-autoalan TES. Vehicle class and years of service select the 1 June 2026 hourly table.",
+    h1: "Truck Driver Salary in Finland (Kuorma-autonkuljettaja)",
+    intro:
+      "Truck and lorry drivers in domestic and international goods transport are covered by the generally binding Road Freight Collective Agreement between Autoliikenteen Työnantajaliitto and AKT. The table wage depends on the vehicle class and, for domestic rows, on years of service.",
+    context:
+      "These rows are the 1 June 2026 hourly amounts. The agreement also publishes a 2-week (80-hour) amount on the same row. That figure is not a monthly salary. Domestic rows cover full-trailer and module combinations, semi-trailers (C1E/CE), and rigid trucks (B/C1/C). International traffic is a single table amount of €17.97/h. A separate minimum 8% special supplement can apply in international traffic after two years with the same employer. The agreement prints that increased amount as €19.23/h, and it is not included in the €17.97 row. Evening hours 18:00–22:00 can add 15% of the table wage, and night hours 22:00–06:00 can add 20%.",
+    keyPoints: [
+      "A truck-driver title does not select the vehicle class.",
+      "Rigid truck (B/C1/C), under 4 years, is €16.23/h from 1 June 2026.",
+      "Full-trailer and semi-trailer rows are higher and are published separately.",
+      "Car, van, and driver's-mate rows in the same agreement are not shown on this page.",
+    ],
+  },
+  electrician: {
+    title: "Electrician Salary in Finland 2026 | Electrical Installation TES",
+    description:
+      "Electrician time-wage minima in Finland from the Sähköistys- ja sähköasennusalan TES. Personal time wages for pay groups S–5, 1 August 2026–30 June 2027.",
+    h1: "Electrician Salary in Finland (Sähköasentaja)",
+    intro:
+      "Electrical installation work (sähköasentaja) in Finland follows the Electrical Installation Collective Agreement between Sähköliitto, STTA, and PALTA. Time-work pay uses pay groups S and 1–5. The job title does not assign the group.",
+    context:
+      "The amounts below are the personal time wages (henkilökohtainen aikapalkka) in TES 8 § A 2, table B, for 1 August 2026–30 June 2027. The agreement says a company-specific personal time wage must be at least this table. These rows are not the lower basic hourly rate (perustuntipalkka) and they are not the piecework guarantee wage. For this period, non-shift evening work 18:00–22:00 can add €1.49/h and non-shift night work 22:00–06:00 can add €2.72/h when the section's conditions are met.",
+    keyPoints: [
+      "Pay group S personal time wage is €13.10/h in the current table.",
+      "Groups 1–5 run from €15.90/h to €21.91/h.",
+      "Piecework (urakka) uses a different guarantee table and is not published here.",
+      "The pay group is defined by the agreement's job-demand texts, not by the title electrician.",
+    ],
+  },
+  "care-assistant": {
+    title: "Care Assistant Salary in Finland 2026 (Hoiva-avustaja)",
+    description:
+      "Care assistant wages in Finland: private social services TES group B minimum (G18B) for Other Finland. Not a practical-nurse scale and not a capital-region table.",
+    h1: "Care Assistant Salary in Finland (Hoiva-avustaja)",
+    intro:
+      "A care assistant (hoiva-avustaja) is not the same classification as a practical nurse (lähihoitaja). In the private social services collective agreement, hoiva-avustaja is an example task in pay group B. From 1 September 2026 the minimum pay class for that group's basic work is G18B.",
+    context:
+      "Labour Finland already publishes the verified Other Finland G18B hourly scale on the practical-nurse classification table. Those same rows are shown here for care-assistant work in private social services outside the capital region. They are not used for Helsinki, Espoo, Kauniainen, or Vantaa, and they are not used for public wellbeing-services counties. More demanding duties can require a higher class or a task-specific addition. This page does not guess that class.",
+    keyPoints: [
+      "Group B basic work, Other Finland, G18B at 0 years is €13.98/h from 1 September 2026.",
+      "Experience steps on the published table are 0, 5, 8, and 11 years.",
+      "Practical-nurse classes such as G24D are not applied to this occupation.",
+      "Public-sector and capital-region care-assistant pay is not published as this table.",
+    ],
+  },
   "software-developer": {
     title: "Software Developer Salary in Finland 2026 | IT Earnings Data",
     description:
@@ -309,6 +389,7 @@ export function directoryGroups() {
     ["retail-commerce", "Retail and commerce"],
     ["logistics", "Logistics and warehousing"],
     ["construction", "Construction and trades"],
+    ["transport", "Transport and driving"],
     ["health-social-care", "Health and social care"],
     ["security", "Security and guarding"],
     ["office-administration", "Office and administration"],

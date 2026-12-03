@@ -155,4 +155,66 @@ const warehouseCommerce = engine.resolveWage(
 );
 assert(warehouseCommerce.status === "RESOLVED" && warehouseCommerce.record.wage.amount === 13.66, "Explicit commerce logistics may use the commerce table.");
 
+const checked = "2026-12-03";
+const ids = dataset.occupations.map((occupation) => occupation.id);
+assert(new Set(ids).size === ids.length, "Occupation ids stay unique.");
+assert(ids.includes("chef") && ids.includes("warehouse-worker") && ids.includes("construction-worker"), "Existing salary roles stay in place.");
+
+const barista = engine.findOccupation(dataset.occupations, "barista");
+assert(barista && barista.id === "barista", "Barista is a separate occupation.");
+const baristaWage = engine.resolveWage(dataset, barista, { pay_group: "1", experience_level: "0-2" }, checked);
+assert(baristaWage.status === "RESOLVED" && baristaWage.record.wage.amount === 11.97, "Barista uses the hospitality TES table.");
+const baristaSupplements = engine.getApplicableSupplements(dataset, baristaWage.record, checked);
+assert(baristaSupplements.some((item) => item.amount === 1.4), "Barista keeps the hospitality evening supplement.");
+
+const bus = engine.findOccupation(dataset.occupations, "linja-autonkuljettaja");
+const busWage = engine.resolveWage(dataset, bus, { region: "National table", experience_level: "Under 4 years" }, checked);
+assert(busWage.status === "RESOLVED" && busWage.record.wage.amount === 16.69, "Bus national table, under 4 years.");
+assert(busWage.record.wage.monthly_amount == null, "Bus 2-week amount must not be stored as a monthly salary.");
+const busHsl = engine.resolveWage(dataset, bus, { region: "HSL contract traffic", experience_level: "Over 12 years" }, checked);
+assert(busHsl.status === "RESOLVED" && busHsl.record.wage.amount === 20.3, "HSL annex, over 12 years.");
+const busTurku = engine.resolveWage(dataset, bus, { region: "Turku contract traffic", experience_level: "Under 4 years" }, checked);
+assert(busTurku.status === "RESOLVED" && busTurku.record.wage.amount === 17.82, "Turku annex, under 4 years.");
+
+const truck = engine.findOccupation(dataset.occupations, "truck driver");
+const rigid = engine.resolveWage(dataset, truck, { vehicle: "Rigid truck (B/C1/C)", experience_level: "Under 4 years" }, checked);
+assert(rigid.status === "RESOLVED" && rigid.record.wage.amount === 16.23, "Rigid truck, under 4 years.");
+const international = engine.resolveWage(dataset, truck, { vehicle: "International traffic" }, checked);
+assert(international.status === "RESOLVED" && international.record.wage.amount === 17.97, "International traffic table wage.");
+assert(international.record.wage.amount !== 19.23, "The 8% international supplement is not the base table.");
+const truckSupplements = engine.getApplicableSupplements(dataset, rigid.record, checked);
+assert(truckSupplements.some((item) => item.calculation_rule && item.calculation_rule.includes("15%")), "Truck evening supplement is a percentage.");
+assert(!engine.getApplicableSupplements(dataset, busWage.record, checked).length, "Bus rows do not inherit the truck supplement.");
+
+const electrician = engine.findOccupation(dataset.occupations, "sähköasentaja");
+const electricianWage = engine.resolveWage(dataset, electrician, { pay_group: "2" }, checked);
+assert(electricianWage.status === "RESOLVED" && electricianWage.record.wage.amount === 18.59, "Electrician pay group 2 personal time wage.");
+assert(electricianWage.record.wage.amount !== 17.81, "Basic hourly rate is not published as the electrician wage.");
+const electricianSupplements = engine.getApplicableSupplements(dataset, electricianWage.record, checked);
+assert(electricianSupplements.some((item) => item.amount === 1.49), "Electrician evening supplement.");
+assert(electricianSupplements.some((item) => item.amount === 2.72), "Electrician night supplement.");
+
+const care = engine.findOccupation(dataset.occupations, "hoiva-avustaja");
+const careWage = engine.resolveWage(
+  dataset,
+  care,
+  { sector: "private-social-services", region: "other-finland", pay_class: "g18b", experience_level: "0y" },
+  checked
+);
+assert(careWage.status === "RESOLVED" && careWage.record.wage.amount === 13.98, "Care assistant Other Finland G18B, 0 years.");
+const careCapital = engine.resolveWage(
+  dataset,
+  care,
+  { sector: "private-social-services", region: "capital-region" },
+  checked
+);
+assert(careCapital.status === "NO_RESULT", "Capital-region care assistant must not use the Other Finland table.");
+const careNurseClass = engine.resolveWage(
+  dataset,
+  care,
+  { sector: "private-social-services", region: "other-finland", pay_class: "g24d", experience_level: "0y" },
+  checked
+);
+assert(careNurseClass.status === "NO_RESULT", "Care assistant must not use a practical-nurse pay class.");
+
 console.log("Wage expansion tests passed.");

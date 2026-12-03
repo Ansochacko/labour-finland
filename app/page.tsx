@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { WageLookup } from "@/components/wage-lookup";
-import { AdSlot } from "@/components/json-ld";
+import { SponsorSlot } from "@/components/sponsor-slot";
 import { pageMetadata, SITE } from "@/lib/site";
 import { activeOccupations, pageSlug } from "@/lib/dataset";
 
@@ -75,8 +75,8 @@ export default function HomePage() {
             href="/wages"
             eyebrow="Directory"
             title="Browse Verified Pay Scales"
-            description="Explore full collective-agreement wage tables for cleaners, hospitality, commerce, healthcare, and technology."
-            badge="17 Occupations"
+            description="Explore collective-agreement wage tables for cleaning, hospitality, commerce, care, transport, and electrical work."
+            badge={`${activeOccupations().length} Occupations`}
           />
           <HomeCard
             href="/calculator"
@@ -145,7 +145,7 @@ export default function HomePage() {
             </span>
           </div>
         </div>
-        <AdSlot slot="home-after-trust" />
+      <SponsorSlot slot="home-after-trust" />
       </section>
     </main>
   );

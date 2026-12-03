@@ -67,6 +67,48 @@
       "source_url": "https://www.tehy.fi/fi/tyoelamaopas/tyoehtosopimukset/sostes-yksityisen-sosiaalipalvelualan-tyoehtosopimus",
       "last_verified": "2026-09-15",
       "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-personnel-2025-2028",
+      "name": "Bus personnel collective agreement (Linja-autohenkilökunnan työehtosopimus)",
+      "short_name": "Bus personnel",
+      "sector": "bus-transport",
+      "parties": ["Autoliikenteen Työnantajaliitto ry", "Auto- ja Kuljetusalan Työntekijäliitto AKT ry"],
+      "valid_from": "2025-02-26",
+      "valid_until": "2028-01-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/tyoehtosopimukset/linja-autohenkilokunta/",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED",
+      "notes": "Identifies the generally binding bus-personnel agreement. Numeric rows are published separately for the national table and the HSL and Turku contract-traffic annexes."
+    },
+    {
+      "id": "truck-transport-2025-2028",
+      "name": "Road freight collective agreement (Kuorma-autoalan työehtosopimus)",
+      "short_name": "Road freight",
+      "sector": "road-freight",
+      "parties": ["Autoliikenteen Työnantajaliitto ry", "Auto- ja Kuljetusalan Työntekijäliitto AKT ry"],
+      "valid_from": "2025-02-26",
+      "valid_until": "2028-01-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/tyoehtosopimukset/kuorma-autoala/",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED",
+      "notes": "Identifies the generally binding road-freight agreement. A vehicle class is not guessed from the title truck driver."
+    },
+    {
+      "id": "electrical-installation-2025-2028",
+      "name": "Electrical installation collective agreement (Sähköistys- ja sähköasennusalan työehtosopimus)",
+      "short_name": "Electrical installation",
+      "sector": "electrical-installation",
+      "parties": ["Sähköliitto", "STTA", "PALTA"],
+      "valid_from": "2025-04-01",
+      "valid_until": "2028-03-31",
+      "source_name": "Sähköliitto, STTA and PALTA",
+      "source_url": "https://sahkoliitto.fi/sopimusalamme-ja-sopimuksemme/005-sahkoistys-ja-sahkoasennusala/",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED",
+      "notes": "Identifies the electrical installation agreement. Published wage rows are the personal time wages in TES 8 § A 2 table B, not the basic hourly rate and not the piecework guarantee."
     }
   ],
   "allowed_verification_statuses": [

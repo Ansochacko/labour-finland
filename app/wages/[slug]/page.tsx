@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
 import { WageLookup } from "@/components/wage-lookup";
 import { EmptyVerifiedState, WageTable } from "@/components/wage-table";
-import { AdSlot } from "@/components/json-ld";
+import { SponsorSlot } from "@/components/sponsor-slot";
 import { pageMetadata, absoluteUrl, SITE, breadcrumbJsonLd } from "@/lib/site";
 import {
   activeOccupations,
@@ -261,6 +261,8 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
         </section>
       ) : null}
 
+      <SponsorSlot slot="occupation-after-sources" />
+
       {/* Interactive Grade Lookup Tool */}
       <section className="mt-14">
         <div className="border-b border-line pb-4">
@@ -279,7 +281,6 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
           <WageLookup initialQuery={occupation.name} />
         </div>
       </section>
-      <AdSlot slot="occupation-after-lookup" />
 
       {/* Related Occupations Grid */}
       {related.length ? (

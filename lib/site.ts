@@ -16,6 +16,13 @@ export function absoluteUrl(path = "/") {
   return `${SITE.url}${cleanPath}`;
 }
 
+function shareImagePath(title: string) {
+  const params = new URLSearchParams({
+    title: title.replace(/\s+/g, " ").trim().slice(0, 140),
+  });
+  return `/og?${params.toString()}`;
+}
+
 export function pageMetadata(input: {
   title: string;
   description: string;
@@ -23,6 +30,13 @@ export function pageMetadata(input: {
   type?: "website" | "article";
 }) {
   const url = absoluteUrl(input.path);
+  const image = {
+    url: absoluteUrl(shareImagePath(input.title)),
+    width: 1200,
+    height: 630,
+    alt: input.title,
+    type: "image/png",
+  };
   return {
     title: input.title,
     description: input.description,
@@ -37,20 +51,13 @@ export function pageMetadata(input: {
       siteName: SITE.name,
       title: input.title,
       description: input.description,
-      images: [
-        {
-          url: absoluteUrl("/assets/icons/mark.svg"),
-          width: 512,
-          height: 512,
-          alt: "Labour Finland Logo",
-        },
-      ],
+      images: [image],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image" as const,
       title: input.title,
       description: input.description,
-      images: [absoluteUrl("/assets/icons/mark.svg")],
+      images: [image],
     },
   };
 }
