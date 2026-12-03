@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { DirectAnswer } from "@/components/direct-answer";
 import { JsonLd } from "@/components/json-ld";
+import { studentJobsAnswer } from "@/lib/direct-answers";
 import { breadcrumbJsonLd, pageMetadata, SITE, absoluteUrl } from "@/lib/site";
 import { getStudentGuide, studentGuides } from "@/lib/students";
 import type { Metadata } from "next";
@@ -13,9 +15,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const guide = getStudentGuide(slug);
   if (!guide) return { title: "Student Guide not found | Labour Finland" };
+  const answer = guide.slug === "student-jobs-finland" ? studentJobsAnswer() : null;
   return pageMetadata({
-    title: guide.metaTitle,
-    description: guide.description,
+    title: answer?.title || guide.metaTitle,
+    description: answer?.description || guide.description,
     path: `/students/${guide.slug}`,
     type: "article",
   });
@@ -32,11 +35,19 @@ export default async function StudentGuidePage({ params }: { params: Promise<{ s
     { name: guide.title, href: `/students/${guide.slug}` },
   ];
 
-  const faq = guide.sections.map((section) => ({
-    "@type": "Question",
-    name: section.heading,
-    acceptedAnswer: { "@type": "Answer", text: section.body },
-  }));
+  const answer = guide.slug === "student-jobs-finland" ? studentJobsAnswer() : null;
+  const faq = [
+    ...(answer?.faqs.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })) || []),
+    ...guide.sections.map((section) => ({
+      "@type": "Question",
+      name: section.heading,
+      acceptedAnswer: { "@type": "Answer", text: section.body },
+    })),
+  ];
 
   return (
     <main id="main" className="max-w-4xl mx-auto px-4 py-12 sm:px-6">
@@ -53,7 +64,8 @@ export default async function StudentGuidePage({ params }: { params: Promise<{ s
           "@context": "https://schema.org",
           "@type": "Article",
           headline: guide.h1,
-          description: guide.description,
+          description: answer?.lead || guide.description,
+          ...(answer?.dateModified ? { dateModified: answer.dateModified } : {}),
           url: absoluteUrl(`/students/${guide.slug}`),
           author: { "@type": "Organization", name: SITE.name },
         }}
@@ -95,6 +107,8 @@ export default async function StudentGuidePage({ params }: { params: Promise<{ s
           {guide.summary}
         </p>
       </header>
+
+      {answer ? <DirectAnswer answer={answer} /> : null}
 
       {/* Article Sections */}
       <article className="mt-10 space-y-8">

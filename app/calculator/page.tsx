@@ -1,22 +1,33 @@
 import Link from "next/link";
 import { CalculatorForm } from "@/components/calculator-form";
 import { JsonLd } from "@/components/json-ld";
-import { pageMetadata, absoluteUrl, SITE, breadcrumbJsonLd } from "@/lib/site";
+import { calculatorExamples, calculatorPageCopy } from "@/lib/direct-answers";
+import { pageMetadata, absoluteUrl, breadcrumbJsonLd } from "@/lib/site";
+
+const calculatorCopy = calculatorPageCopy();
 
 export const metadata = pageMetadata({
-  title: "Salary Calculator Finland 2026 — Hourly to Monthly Gross Pay",
-  description:
-    "Convert your Finnish hourly wage into estimated weekly, monthly, and annual gross pay. Standard 37.5h full-time benchmark with clear tax and TES caveats.",
+  title: calculatorCopy.title,
+  description: calculatorCopy.description,
   path: "/calculator",
 });
+
+function queryNumber(value: string | undefined, max: number) {
+  if (!value || !/^\d+(\.\d{1,2})?$/.test(value)) return undefined;
+  const parsed = Number(value);
+  if (!Number.isFinite(parsed) || parsed <= 0 || parsed > max) return undefined;
+  return value;
+}
 
 export default async function CalculatorPage({
   searchParams,
 }: {
-  searchParams: Promise<{ hourly_wage?: string }>;
+  searchParams: Promise<{ hourly_wage?: string; hours?: string }>;
 }) {
-  const { hourly_wage } = await searchParams;
-  const preset = hourly_wage ? Number(hourly_wage) : undefined;
+  const { hourly_wage, hours } = await searchParams;
+  const presetHourly = queryNumber(hourly_wage, 500);
+  const presetHours = queryNumber(hours, 168);
+  const examples = calculatorExamples();
 
   const crumbs = [
     { name: "Home", href: "/" },
@@ -32,10 +43,20 @@ export default async function CalculatorPage({
           "@type": "WebApplication",
           name: "Finland Salary & Gross Pay Calculator",
           url: absoluteUrl("/calculator"),
-          description:
-            "Converts hourly wage rates in Finland to weekly, monthly, and annual gross estimates.",
+          description: calculatorCopy.description,
           applicationCategory: "FinanceApplication",
           operatingSystem: "All",
+        }}
+      />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: calculatorCopy.faqs.map((faq) => ({
+            "@type": "Question",
+            name: faq.question,
+            acceptedAnswer: { "@type": "Answer", text: faq.answer },
+          })),
         }}
       />
 
@@ -59,17 +80,49 @@ export default async function CalculatorPage({
           Gross Earnings Estimator
         </div>
         <h1 className="mt-3 font-serif text-4xl sm:text-5xl font-semibold text-ink tracking-tight">
-          Finland Salary Calculator
+          Finland Salary Calculator: Hourly Wage to Monthly Gross
         </h1>
-        <p className="mt-4 text-lg text-muted leading-relaxed">
-          Convert hourly wages into projected weekly, monthly, and annual gross earnings under Finnish standard working hours (typically 37.5 or 40 hours per week).
-        </p>
+        <p className="mt-4 text-lg text-muted leading-relaxed">{calculatorCopy.intro}</p>
       </div>
 
       {/* Calculator Interactive Form */}
       <div className="mt-10">
-        <CalculatorForm presetHourly={preset && Number.isFinite(preset) ? preset : undefined} />
+        <CalculatorForm presetHourly={presetHourly} presetHours={presetHours} />
       </div>
+
+      <section className="mt-14" aria-labelledby="calculator-examples">
+        <div className="border-b border-line pb-4">
+          <h2 id="calculator-examples" className="font-serif text-2xl font-semibold text-ink sm:text-3xl">
+            Worked examples from current TES rates
+          </h2>
+          <p className="mt-2 max-w-3xl text-sm text-muted">
+            Each example uses a verified hourly rate and the same formula as the form. Open an example to fill the calculator, or open the source guide for the full scale.
+          </p>
+        </div>
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          {examples.map((example) => (
+            <article key={example.calculatorHref} className="rounded-2xl border border-line bg-cream p-5 shadow-card">
+              <h3 className="font-serif text-xl font-semibold text-ink">{example.label}</h3>
+              <p className="mt-1 text-sm text-muted">{example.detail}</p>
+              <p className="mt-3 font-serif text-3xl font-bold text-accent-dark tabular-nums">
+                {example.monthlyLabel.replace("/month", "")}
+                <span className="ml-2 text-sm font-medium text-muted">/ month gross</span>
+              </p>
+              <p className="mt-1 font-mono text-xs text-muted">
+                {example.hourlyLabel} × {example.hours} h × 52 ÷ 12 · {example.weeklyLabel} · {example.annualLabel}
+              </p>
+              <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+                <Link href={example.calculatorHref} className="font-semibold text-accent hover:underline">
+                  Use this example →
+                </Link>
+                <Link href={example.sourceHref} className="font-semibold text-accent hover:underline">
+                  {example.sourceLabel} →
+                </Link>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
 
       {/* Educational context sections */}
       <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -116,10 +169,40 @@ export default async function CalculatorPage({
         </article>
       </div>
 
+      <section className="mt-14" aria-labelledby="calculator-faq">
+        <h2 id="calculator-faq" className="font-serif text-2xl font-semibold text-ink sm:text-3xl">
+          Salary calculator questions
+        </h2>
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          {calculatorCopy.faqs.map((faq) => (
+            <article key={faq.question} className="rounded-2xl border border-line bg-cream p-5">
+              <h3 className="font-serif text-lg font-semibold text-ink">{faq.question}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted">{faq.answer}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
       {/* Helpful Links */}
       <div className="mt-12 flex flex-wrap gap-4 border-t border-line pt-6 text-xs text-muted">
+        <Link href="/wages/cleaner-salary-finland" className="hover:text-accent underline font-medium">
+          Cleaner salary scale
+        </Link>
+        <span>•</span>
+        <Link href="/wages/restaurant-worker-salary-finland" className="hover:text-accent underline font-medium">
+          Restaurant worker salary scale
+        </Link>
+        <span>•</span>
+        <Link href="/wages/practical-nurse-salary-finland" className="hover:text-accent underline font-medium">
+          Practical nurse salary scale
+        </Link>
+        <span>•</span>
+        <Link href="/students/student-jobs-finland" className="hover:text-accent underline font-medium">
+          Student jobs and pay
+        </Link>
+        <span>•</span>
         <Link href="/wages" className="hover:text-accent underline font-medium">
-          Browse verified occupation wage tables
+          All occupation wage tables
         </Link>
         <span>•</span>
         <Link href="/working-in-finland/how-to-read-finnish-payslip" className="hover:text-accent underline font-medium">

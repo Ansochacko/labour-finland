@@ -1,39 +1,44 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { formatEuro } from "@/lib/format";
-
-function calculate(hourly: number, hours: number) {
-  const weekly = hourly * hours;
-  const annual = weekly * 52;
-  const monthly = annual / 12;
-  return { weekly, monthly, annual };
-}
+import { grossFromHourly } from "@/lib/gross-pay";
 
 const COMMON_RATES = [
-  { label: "€11.33 (Trainee)", value: "11.33" },
-  { label: "€12.59 (Cleaner Grade 2)", value: "12.59" },
-  { label: "€13.22 (Grade 3)", value: "13.22" },
-  { label: "€14.05 (Scale 4)", value: "14.05" },
+  { label: "€11.33 (Cleaner trainee)", value: "11.33" },
+  { label: "€11.97 (Restaurant group 1)", value: "11.97" },
+  { label: "€12.59 (Cleaner grade 2)", value: "12.59" },
+  { label: "€13.20 (Care table, lowest)", value: "13.20" },
 ];
 
 const COMMON_HOURS = [
   { label: "37.5 h (Full-time)", value: "37.5" },
-  { label: "38.25 h (Standard)", value: "38.25" },
-  { label: "40.0 h (Standard)", value: "40" },
-  { label: "20.0 h (Part-time)", value: "20" },
+  { label: "30 h (Student term avg)", value: "30" },
+  { label: "20 h (Part-time)", value: "20" },
+  { label: "40 h (Industrial)", value: "40" },
 ];
 
-export function CalculatorForm({ presetHourly }: { presetHourly?: number }) {
-  const [hourly, setHourly] = useState(presetHourly ? String(presetHourly) : "12.59");
-  const [hours, setHours] = useState("37.5");
+export function CalculatorForm({
+  presetHourly,
+  presetHours,
+}: {
+  presetHourly?: string;
+  presetHours?: string;
+}) {
+  const [hourly, setHourly] = useState(presetHourly || "12.59");
+  const [hours, setHours] = useState(presetHours || "37.5");
+
+  useEffect(() => {
+    if (presetHourly) setHourly(presetHourly);
+    if (presetHours) setHours(presetHours);
+  }, [presetHourly, presetHours]);
 
   const parsedHourly = Number(hourly);
   const parsedHours = Number(hours);
   const valid = parsedHourly > 0 && parsedHours > 0 && parsedHours <= 168;
   const result = useMemo(
-    () => (valid ? calculate(parsedHourly, parsedHours) : null),
+    () => (valid ? grossFromHourly(parsedHourly, parsedHours) : null),
     [parsedHourly, parsedHours, valid]
   );
 

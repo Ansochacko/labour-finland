@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { DirectAnswer } from "@/components/direct-answer";
 import { JsonLd } from "@/components/json-ld";
 import { WageLookup } from "@/components/wage-lookup";
 import { EmptyVerifiedState, WageTable } from "@/components/wage-table";
@@ -14,6 +15,7 @@ import {
   statfinFor,
   statfinMeta,
 } from "@/lib/dataset";
+import { salaryDirectAnswer } from "@/lib/direct-answers";
 import { occupationPageCopy } from "@/lib/occupation-pages";
 import { formatEuro } from "@/lib/format";
 import type { Metadata } from "next";
@@ -41,6 +43,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
   if (!occupation) notFound();
 
   const copy = occupationPageCopy(occupation.id);
+  const answer = salaryDirectAnswer(occupation.id);
   const dataset = getDataset();
   const records = engine.eligibleWageRecords(dataset, occupation.id);
   const agreement = records[0] ? engine.getAgreement(dataset, records[0].agreement_id) : null;
@@ -70,6 +73,34 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
           isPartOf: { "@type": "WebSite", name: SITE.name, url: SITE.url },
         }}
       />
+      {answer ? (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "Article",
+            headline: copy.h1,
+            description: answer.lead,
+            dateModified: answer.dateModified,
+            url: absoluteUrl(`/wages/${slug}`),
+            author: { "@type": "Organization", name: SITE.name, url: SITE.url },
+            publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
+            mainEntityOfPage: absoluteUrl(`/wages/${slug}`),
+          }}
+        />
+      ) : null}
+      {answer ? (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: answer.faqs.map((faq) => ({
+              "@type": "Question",
+              name: faq.question,
+              acceptedAnswer: { "@type": "Answer", text: faq.answer },
+            })),
+          }}
+        />
+      ) : null}
 
       {/* Breadcrumbs Navigation */}
       <nav className="flex items-center text-xs font-medium text-muted" aria-label="Breadcrumb">
@@ -106,6 +137,8 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
           {copy.context}
         </p>
       </div>
+
+      {answer ? <DirectAnswer answer={answer} /> : null}
 
       {/* Key Takeaways Card */}
       {copy.keyPoints && copy.keyPoints.length > 0 && (
@@ -168,7 +201,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
               </div>
               {primaryRate && (
                 <Link
-                  href={`/calculator?hourly_wage=${primaryRate}`}
+                  href={`/calculator?hourly_wage=${primaryRate}&hours=37.5`}
                   className="font-semibold text-accent hover:underline inline-flex items-center gap-1"
                 >
                   Calculate monthly gross for this wage →
@@ -310,6 +343,10 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
 
       {/* Helpful internal links footer */}
       <div className="mt-12 flex flex-wrap gap-4 border-t border-line pt-6 text-xs text-muted">
+        <Link href="/calculator" className="hover:text-accent underline font-medium">
+          Hourly to monthly salary calculator
+        </Link>
+        <span>•</span>
         <Link href="/methodology" className="hover:text-accent underline font-medium">
           How these figures are verified
         </Link>
