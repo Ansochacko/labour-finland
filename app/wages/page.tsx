@@ -8,7 +8,7 @@ import { directoryGroups, occupationPageCopy } from "@/lib/occupation-pages";
 export const metadata = pageMetadata({
   title: "Wages in Finland by Occupation 2026 — Collective Agreement Directory",
   description:
-    "Explore verified Finnish collective-agreement wage scales by occupation: cleaner, restaurant worker, retail, nursing, logistics, construction, and IT.",
+    "Explore Finnish collective-agreement wage scales by occupation, including cleaning, hospitality, care, bus and truck driving, electrical work, retail, and IT.",
   path: "/wages",
 });
 

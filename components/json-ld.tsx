@@ -7,7 +7,3 @@ export function JsonLd({ data }: { data: Record<string, unknown> | Record<string
   );
 }
 
-export function AdSlot({ slot }: { slot: string }) {
-  void slot;
-  return null;
-}

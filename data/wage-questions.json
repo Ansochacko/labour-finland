@@ -196,6 +196,115 @@
         { "value": "11y", "label": "11 years" },
         { "value": "__table__", "label": "I'm not sure", "action": "SHOW_TABLE" }
       ]
+    },
+    {
+      "id": "bus-region",
+      "type": "single_choice",
+      "answer_key": "region",
+      "ask_when": "ALWAYS",
+      "lead": "Bus-driver table wages depend on which pay annex applies.",
+      "prompt": "Which bus pay table applies?",
+      "why": "The national linja-autonkuljettaja table is not the HSL or Turku contract-traffic annex. Labour Finland does not guess the annex from the job title.",
+      "verification_status": "VERIFIED",
+      "options": [
+        { "value": "National table", "label": "National table" },
+        { "value": "HSL contract traffic", "label": "HSL contract traffic (capital region)" },
+        { "value": "Turku contract traffic", "label": "Turku (Föli) contract traffic" },
+        { "value": "__table__", "label": "I'm not sure", "action": "SHOW_TABLE" }
+      ]
+    },
+    {
+      "id": "bus-experience",
+      "type": "single_choice",
+      "answer_key": "experience_level",
+      "prompt": "How many years of qualifying driver service apply?",
+      "why": "The bus table steps at under 4 years, 4–8 years, 8–12 years, and over 12 years. Vocational qualifications can add months or years under the agreement. Labour Finland does not calculate that service.",
+      "verification_status": "VERIFIED",
+      "options": [
+        { "value": "Under 4 years", "label": "Under 4 years" },
+        { "value": "4-8 years", "label": "4–8 years" },
+        { "value": "8-12 years", "label": "8–12 years" },
+        { "value": "Over 12 years", "label": "Over 12 years" },
+        { "value": "__table__", "label": "I'm not sure", "action": "SHOW_TABLE" }
+      ]
+    },
+    {
+      "id": "truck-vehicle",
+      "type": "single_choice",
+      "answer_key": "vehicle",
+      "ask_when": "ALWAYS",
+      "lead": "Road-freight table wages depend on the vehicle class.",
+      "prompt": "Which vehicle class is in the wage table?",
+      "why": "Kuorma-autoalan TES publishes separate rows for full-trailer, semi-trailer, rigid truck, and international traffic. The title truck driver does not select one row.",
+      "verification_status": "VERIFIED",
+      "options": [
+        { "value": "Full trailer or module", "label": "Full trailer or module combination" },
+        { "value": "Semi-trailer (C1E/CE)", "label": "Semi-trailer or tractor (C1E/CE)" },
+        { "value": "Rigid truck (B/C1/C)", "label": "Rigid truck, pump truck or wheel loader (B/C1/C)" },
+        { "value": "International traffic", "label": "International traffic" },
+        { "value": "__table__", "label": "I'm not sure", "action": "SHOW_TABLE" }
+      ]
+    },
+    {
+      "id": "truck-experience",
+      "type": "single_choice",
+      "answer_key": "experience_level",
+      "prompt": "How many years of qualifying service apply?",
+      "why": "Domestic road-freight rows step at under 4, 4–8, 8–12, and over 12 years. The international row is a single table amount.",
+      "verification_status": "VERIFIED",
+      "options": [
+        { "value": "Under 4 years", "label": "Under 4 years" },
+        { "value": "4-8 years", "label": "4–8 years" },
+        { "value": "8-12 years", "label": "8–12 years" },
+        { "value": "Over 12 years", "label": "Over 12 years" },
+        { "value": "__table__", "label": "I'm not sure", "action": "SHOW_TABLE" }
+      ]
+    },
+    {
+      "id": "electrician-pay-group",
+      "type": "single_choice",
+      "answer_key": "pay_group",
+      "ask_when": "ALWAYS",
+      "lead": "Electrical installation time wages depend on the pay group.",
+      "prompt": "Which pay group is in the employment terms?",
+      "why": "Sähköistys- ja sähköasennusalan TES uses pay groups S and 1–5. Labour Finland does not assign an electrician job title to a group.",
+      "verification_status": "VERIFIED",
+      "options": [
+        { "value": "S", "label": "Pay group S" },
+        { "value": "1", "label": "Pay group 1" },
+        { "value": "2", "label": "Pay group 2" },
+        { "value": "3", "label": "Pay group 3" },
+        { "value": "4", "label": "Pay group 4" },
+        { "value": "5", "label": "Pay group 5" },
+        { "value": "__table__", "label": "I'm not sure", "action": "SHOW_TABLE" }
+      ]
+    },
+    {
+      "id": "care-assistant-sector",
+      "type": "single_choice",
+      "answer_key": "sector",
+      "ask_when": "ALWAYS",
+      "prompt": "Which sector does this care-assistant work belong to?",
+      "why": "Hoiva-avustaja is an example task in private social services pay group B. It is not a practical-nurse class, and a public-sector employer can use a different agreement.",
+      "verification_status": "VERIFIED",
+      "options": [
+        { "value": "private-social-services", "label": "Private social services" },
+        { "value": "public-health-social-care", "label": "Public health or social care", "always_include": true },
+        { "value": "other", "label": "Another sector / I'm not sure", "always_include": true }
+      ]
+    },
+    {
+      "id": "care-assistant-region",
+      "type": "single_choice",
+      "answer_key": "region",
+      "ask_when": "ALWAYS",
+      "prompt": "Where is the workplace?",
+      "why": "The published care-assistant rows are the Other Finland private social services G18B scale. They are not used for the capital region.",
+      "verification_status": "VERIFIED",
+      "options": [
+        { "value": "other-finland", "label": "Other Finland" },
+        { "value": "capital-region", "label": "Helsinki, Espoo, Kauniainen or Vantaa", "always_include": true }
+      ]
     }
   ],
   "supported_question_types": [

@@ -556,7 +556,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -594,7 +595,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -632,7 +634,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -670,7 +673,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -708,7 +712,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -746,7 +751,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -784,7 +790,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -822,7 +829,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -860,7 +868,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -898,7 +907,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -936,7 +946,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -974,7 +985,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1012,7 +1024,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1050,7 +1063,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1088,7 +1102,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1126,7 +1141,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1164,7 +1180,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1202,7 +1219,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1240,7 +1258,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -1278,7 +1297,8 @@
         "chef",
         "kitchen-worker",
         "hotel-worker",
-        "hospitality-worker"
+        "hospitality-worker",
+        "barista"
       ],
       "agreement_id": "hotel-restaurant-leisure-2025-2028",
       "classification": {
@@ -3677,7 +3697,8 @@
       "id": "sostes-2026-09-g18b-0y",
       "occupation_id": "practical-nurse",
       "occupation_ids": [
-        "practical-nurse"
+        "practical-nurse",
+        "care-assistant"
       ],
       "agreement_id": "private-social-services",
       "classification": {
@@ -3700,7 +3721,7 @@
       "effective_until": null,
       "source_name": "Tehy",
       "source_url": "https://www.tehy.fi/fi/tyoelamaopas/tyoehtosopimukset/sostes-yksityisen-sosiaalipalvelualan-tyoehtosopimus",
-      "notes": "This is the Other Finland hourly wage-scale amount for the selected private social services pay class and experience stage. It is not used for the capital region or for public-sector practical nurses. A job title does not identify the pay class.",
+      "notes": "This is the Other Finland hourly wage-scale amount for private social services pay class B / G18B at the selected experience stage. From 1 September 2026, G18B is the minimum pay class for pay group B basic work. The agreement lists hoiva-avustaja (care assistant) as an example task in group B. This row is not a practical-nurse class, and it is not used for the capital region or for public-sector employment.",
       "conditions": "Other Finland, B / G18B, 0 years.",
       "last_verified": "2026-09-15",
       "verification_status": "VERIFIED"
@@ -3709,7 +3730,8 @@
       "id": "sostes-2026-09-g18b-5y",
       "occupation_id": "practical-nurse",
       "occupation_ids": [
-        "practical-nurse"
+        "practical-nurse",
+        "care-assistant"
       ],
       "agreement_id": "private-social-services",
       "classification": {
@@ -3732,7 +3754,7 @@
       "effective_until": null,
       "source_name": "Tehy",
       "source_url": "https://www.tehy.fi/fi/tyoelamaopas/tyoehtosopimukset/sostes-yksityisen-sosiaalipalvelualan-tyoehtosopimus",
-      "notes": "This is the Other Finland hourly wage-scale amount for the selected private social services pay class and experience stage. It is not used for the capital region or for public-sector practical nurses. A job title does not identify the pay class.",
+      "notes": "This is the Other Finland hourly wage-scale amount for private social services pay class B / G18B at the selected experience stage. From 1 September 2026, G18B is the minimum pay class for pay group B basic work. The agreement lists hoiva-avustaja (care assistant) as an example task in group B. This row is not a practical-nurse class, and it is not used for the capital region or for public-sector employment.",
       "conditions": "Other Finland, B / G18B, 5 years.",
       "last_verified": "2026-09-15",
       "verification_status": "VERIFIED"
@@ -3741,7 +3763,8 @@
       "id": "sostes-2026-09-g18b-8y",
       "occupation_id": "practical-nurse",
       "occupation_ids": [
-        "practical-nurse"
+        "practical-nurse",
+        "care-assistant"
       ],
       "agreement_id": "private-social-services",
       "classification": {
@@ -3764,7 +3787,7 @@
       "effective_until": null,
       "source_name": "Tehy",
       "source_url": "https://www.tehy.fi/fi/tyoelamaopas/tyoehtosopimukset/sostes-yksityisen-sosiaalipalvelualan-tyoehtosopimus",
-      "notes": "This is the Other Finland hourly wage-scale amount for the selected private social services pay class and experience stage. It is not used for the capital region or for public-sector practical nurses. A job title does not identify the pay class.",
+      "notes": "This is the Other Finland hourly wage-scale amount for private social services pay class B / G18B at the selected experience stage. From 1 September 2026, G18B is the minimum pay class for pay group B basic work. The agreement lists hoiva-avustaja (care assistant) as an example task in group B. This row is not a practical-nurse class, and it is not used for the capital region or for public-sector employment.",
       "conditions": "Other Finland, B / G18B, 8 years.",
       "last_verified": "2026-09-15",
       "verification_status": "VERIFIED"
@@ -3773,7 +3796,8 @@
       "id": "sostes-2026-09-g18b-11y",
       "occupation_id": "practical-nurse",
       "occupation_ids": [
-        "practical-nurse"
+        "practical-nurse",
+        "care-assistant"
       ],
       "agreement_id": "private-social-services",
       "classification": {
@@ -3796,7 +3820,7 @@
       "effective_until": null,
       "source_name": "Tehy",
       "source_url": "https://www.tehy.fi/fi/tyoelamaopas/tyoehtosopimukset/sostes-yksityisen-sosiaalipalvelualan-tyoehtosopimus",
-      "notes": "This is the Other Finland hourly wage-scale amount for the selected private social services pay class and experience stage. It is not used for the capital region or for public-sector practical nurses. A job title does not identify the pay class.",
+      "notes": "This is the Other Finland hourly wage-scale amount for private social services pay class B / G18B at the selected experience stage. From 1 September 2026, G18B is the minimum pay class for pay group B basic work. The agreement lists hoiva-avustaja (care assistant) as an example task in group B. This row is not a practical-nurse class, and it is not used for the capital region or for public-sector employment.",
       "conditions": "Other Finland, B / G18B, 11 years.",
       "last_verified": "2026-09-15",
       "verification_status": "VERIFIED"
@@ -5335,6 +5359,856 @@
       "notes": "This is the Other Finland hourly wage-scale amount for the selected private social services pay class and experience stage. It is not used for the capital region or for public-sector practical nurses. A job title does not identify the pay class.",
       "conditions": "Other Finland, F / G32, 11 years.",
       "last_verified": "2026-09-15",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-national-under-4",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "National table",
+        "experience_level": "Under 4 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 16.69,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), National table, Under 4 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,335.20 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "National table, Under 4 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-national-4-8",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "National table",
+        "experience_level": "4-8 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 16.94,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), National table, 4-8 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,355.20 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "National table, 4-8 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-national-8-12",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "National table",
+        "experience_level": "8-12 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 17.44,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), National table, 8-12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,395.20 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "National table, 8-12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-national-over-12",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "National table",
+        "experience_level": "Over 12 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 17.78,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), National table, Over 12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,422.40 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "National table, Over 12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-hsl-under-4",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "HSL contract traffic",
+        "experience_level": "Under 4 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 18.41,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), HSL contract traffic, Under 4 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,472.80 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "HSL contract traffic, Under 4 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-hsl-4-8",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "HSL contract traffic",
+        "experience_level": "4-8 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 19.11,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), HSL contract traffic, 4-8 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,528.80 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "HSL contract traffic, 4-8 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-hsl-8-12",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "HSL contract traffic",
+        "experience_level": "8-12 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 19.84,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), HSL contract traffic, 8-12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,587.20 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "HSL contract traffic, 8-12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-hsl-over-12",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "HSL contract traffic",
+        "experience_level": "Over 12 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 20.3,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), HSL contract traffic, Over 12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,624.00 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "HSL contract traffic, Over 12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-turku-under-4",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "Turku contract traffic",
+        "experience_level": "Under 4 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 17.82,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), Turku contract traffic, Under 4 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,425.60 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Turku contract traffic, Under 4 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-turku-4-8",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "Turku contract traffic",
+        "experience_level": "4-8 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 18.46,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), Turku contract traffic, 4-8 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,476.80 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Turku contract traffic, 4-8 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-turku-8-12",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "Turku contract traffic",
+        "experience_level": "8-12 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 19.15,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), Turku contract traffic, 8-12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,532.00 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Turku contract traffic, 8-12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "bus-2026-06-turku-over-12",
+      "occupation_id": "bus-driver",
+      "agreement_id": "bus-personnel-2025-2028",
+      "classification": {
+        "region": "Turku contract traffic",
+        "experience_level": "Over 12 years",
+        "grade": "Bus driver",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver"
+      },
+      "wage": {
+        "amount": 19.56,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Linja-autohenkilokunnan-tyoehtosopimus-2025-2028-2.pdf",
+      "notes": "Hourly table wage for a bus driver (linja-autonkuljettaja), Turku contract traffic, Over 12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,564.80 for 80 hours. That 2-week figure is not a monthly salary. The national table, the HSL contract-traffic annex, and the Turku contract-traffic annex are not interchangeable. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Turku contract traffic, Over 12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-rigid-under-4",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Rigid truck (B/C1/C)",
+        "experience_level": "Under 4 years",
+        "grade": "Rigid truck (B/C1/C)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 16.23,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Rigid truck (B/C1/C), Under 4 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,298.40 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Rigid truck (B/C1/C), Under 4 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-rigid-4-8",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Rigid truck (B/C1/C)",
+        "experience_level": "4-8 years",
+        "grade": "Rigid truck (B/C1/C)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 16.4,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Rigid truck (B/C1/C), 4-8 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,312.00 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Rigid truck (B/C1/C), 4-8 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-rigid-8-12",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Rigid truck (B/C1/C)",
+        "experience_level": "8-12 years",
+        "grade": "Rigid truck (B/C1/C)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 16.88,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Rigid truck (B/C1/C), 8-12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,350.40 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Rigid truck (B/C1/C), 8-12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-rigid-over-12",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Rigid truck (B/C1/C)",
+        "experience_level": "Over 12 years",
+        "grade": "Rigid truck (B/C1/C)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 17.22,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Rigid truck (B/C1/C), Over 12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,377.60 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Rigid truck (B/C1/C), Over 12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-semi-under-4",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Semi-trailer (C1E/CE)",
+        "experience_level": "Under 4 years",
+        "grade": "Semi-trailer (C1E/CE)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 16.56,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Semi-trailer (C1E/CE), Under 4 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,324.80 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Semi-trailer (C1E/CE), Under 4 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-semi-4-8",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Semi-trailer (C1E/CE)",
+        "experience_level": "4-8 years",
+        "grade": "Semi-trailer (C1E/CE)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 16.73,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Semi-trailer (C1E/CE), 4-8 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,338.40 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Semi-trailer (C1E/CE), 4-8 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-semi-8-12",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Semi-trailer (C1E/CE)",
+        "experience_level": "8-12 years",
+        "grade": "Semi-trailer (C1E/CE)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 17.24,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Semi-trailer (C1E/CE), 8-12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,379.20 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Semi-trailer (C1E/CE), 8-12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-semi-over-12",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Semi-trailer (C1E/CE)",
+        "experience_level": "Over 12 years",
+        "grade": "Semi-trailer (C1E/CE)",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 17.57,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Semi-trailer (C1E/CE), Over 12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,405.60 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Semi-trailer (C1E/CE), Over 12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-full-under-4",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Full trailer or module",
+        "experience_level": "Under 4 years",
+        "grade": "Full trailer or module",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 17.13,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Full trailer or module, Under 4 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,370.40 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Full trailer or module, Under 4 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-full-4-8",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Full trailer or module",
+        "experience_level": "4-8 years",
+        "grade": "Full trailer or module",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 17.31,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Full trailer or module, 4-8 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,384.80 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Full trailer or module, 4-8 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-full-8-12",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Full trailer or module",
+        "experience_level": "8-12 years",
+        "grade": "Full trailer or module",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 17.81,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Full trailer or module, 8-12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,424.80 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Full trailer or module, 8-12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-full-over-12",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "Full trailer or module",
+        "experience_level": "Over 12 years",
+        "grade": "Full trailer or module",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null
+      },
+      "wage": {
+        "amount": 18.17,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for road freight, Full trailer or module, Over 12 years, from 1 June 2026. The same agreement row publishes a 2-week amount of €1,453.60 for 80 hours. That 2-week figure is not a monthly salary. Car, van, and driver's-mate rows in the same agreement are not published on the truck-driver page. A later table dated 1 June 2027 is in the same agreement and is not this row.",
+      "conditions": "Full trailer or module, Over 12 years.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "truck-2026-06-international",
+      "occupation_id": "truck-driver",
+      "agreement_id": "truck-transport-2025-2028",
+      "classification": {
+        "vehicle": "International traffic",
+        "grade": "International traffic",
+        "pay_group": null,
+        "points": null,
+        "job_type": "driver",
+        "region": null,
+        "experience_level": null
+      },
+      "wage": {
+        "amount": 17.97,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-06-01",
+      "effective_until": "2027-05-31",
+      "source_name": "AKT — Finnish Transport Workers' Union",
+      "source_url": "https://akt.fi/wp-content/uploads/2026/01/Kuorma-autoalan-tyoehtosopimus-2025-2028.pdf",
+      "notes": "Hourly table wage for international road freight from 1 June 2026. The same row publishes a 2-week amount of €1,437.60 for 80 hours. That 2-week figure is not a monthly salary. A separate minimum 8% special supplement can apply after two years with the same employer in international traffic. The agreement prints that increased amount as €19.23/h. It is not included in this row.",
+      "conditions": "International traffic table wage, before any company-service supplement.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "elec-2026-08-gs",
+      "occupation_id": "electrician",
+      "agreement_id": "electrical-installation-2025-2028",
+      "classification": {
+        "pay_group": "S",
+        "grade": "Pay group S",
+        "points": null,
+        "job_type": "time-work",
+        "region": null,
+        "experience_level": null
+      },
+      "wage": {
+        "amount": 13.1,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-08-01",
+      "effective_until": "2027-06-30",
+      "source_name": "Sähköliitto, STTA and PALTA",
+      "source_url": "https://sahkoliitto.fi/wp-content/uploads/2025/06/Sahkoistys-ja-sahkoasennus_taulukot-ja-lisat-2025-2028.pdf",
+      "notes": "Personal time wage (henkilökohtainen aikapalkka) for pay group S, TES 8 § A 2 table B, 1 August 2026–30 June 2027. The agreement requires a company-specific personal time wage to be at least this amount. This row is not the basic hourly rate (perustuntipalkka) and it is not the piecework guarantee wage.",
+      "conditions": "Pay group S, personal time wage.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "elec-2026-08-g1",
+      "occupation_id": "electrician",
+      "agreement_id": "electrical-installation-2025-2028",
+      "classification": {
+        "pay_group": "1",
+        "grade": "Pay group 1",
+        "points": null,
+        "job_type": "time-work",
+        "region": null,
+        "experience_level": null
+      },
+      "wage": {
+        "amount": 15.9,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-08-01",
+      "effective_until": "2027-06-30",
+      "source_name": "Sähköliitto, STTA and PALTA",
+      "source_url": "https://sahkoliitto.fi/wp-content/uploads/2025/06/Sahkoistys-ja-sahkoasennus_taulukot-ja-lisat-2025-2028.pdf",
+      "notes": "Personal time wage (henkilökohtainen aikapalkka) for pay group 1, TES 8 § A 2 table B, 1 August 2026–30 June 2027. The agreement requires a company-specific personal time wage to be at least this amount. This row is not the basic hourly rate (perustuntipalkka) and it is not the piecework guarantee wage.",
+      "conditions": "Pay group 1, personal time wage.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "elec-2026-08-g2",
+      "occupation_id": "electrician",
+      "agreement_id": "electrical-installation-2025-2028",
+      "classification": {
+        "pay_group": "2",
+        "grade": "Pay group 2",
+        "points": null,
+        "job_type": "time-work",
+        "region": null,
+        "experience_level": null
+      },
+      "wage": {
+        "amount": 18.59,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-08-01",
+      "effective_until": "2027-06-30",
+      "source_name": "Sähköliitto, STTA and PALTA",
+      "source_url": "https://sahkoliitto.fi/wp-content/uploads/2025/06/Sahkoistys-ja-sahkoasennus_taulukot-ja-lisat-2025-2028.pdf",
+      "notes": "Personal time wage (henkilökohtainen aikapalkka) for pay group 2, TES 8 § A 2 table B, 1 August 2026–30 June 2027. The agreement requires a company-specific personal time wage to be at least this amount. This row is not the basic hourly rate (perustuntipalkka) and it is not the piecework guarantee wage.",
+      "conditions": "Pay group 2, personal time wage.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "elec-2026-08-g3",
+      "occupation_id": "electrician",
+      "agreement_id": "electrical-installation-2025-2028",
+      "classification": {
+        "pay_group": "3",
+        "grade": "Pay group 3",
+        "points": null,
+        "job_type": "time-work",
+        "region": null,
+        "experience_level": null
+      },
+      "wage": {
+        "amount": 19.72,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-08-01",
+      "effective_until": "2027-06-30",
+      "source_name": "Sähköliitto, STTA and PALTA",
+      "source_url": "https://sahkoliitto.fi/wp-content/uploads/2025/06/Sahkoistys-ja-sahkoasennus_taulukot-ja-lisat-2025-2028.pdf",
+      "notes": "Personal time wage (henkilökohtainen aikapalkka) for pay group 3, TES 8 § A 2 table B, 1 August 2026–30 June 2027. The agreement requires a company-specific personal time wage to be at least this amount. This row is not the basic hourly rate (perustuntipalkka) and it is not the piecework guarantee wage.",
+      "conditions": "Pay group 3, personal time wage.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "elec-2026-08-g4",
+      "occupation_id": "electrician",
+      "agreement_id": "electrical-installation-2025-2028",
+      "classification": {
+        "pay_group": "4",
+        "grade": "Pay group 4",
+        "points": null,
+        "job_type": "time-work",
+        "region": null,
+        "experience_level": null
+      },
+      "wage": {
+        "amount": 20.75,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-08-01",
+      "effective_until": "2027-06-30",
+      "source_name": "Sähköliitto, STTA and PALTA",
+      "source_url": "https://sahkoliitto.fi/wp-content/uploads/2025/06/Sahkoistys-ja-sahkoasennus_taulukot-ja-lisat-2025-2028.pdf",
+      "notes": "Personal time wage (henkilökohtainen aikapalkka) for pay group 4, TES 8 § A 2 table B, 1 August 2026–30 June 2027. The agreement requires a company-specific personal time wage to be at least this amount. This row is not the basic hourly rate (perustuntipalkka) and it is not the piecework guarantee wage.",
+      "conditions": "Pay group 4, personal time wage.",
+      "last_verified": "2026-12-03",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "id": "elec-2026-08-g5",
+      "occupation_id": "electrician",
+      "agreement_id": "electrical-installation-2025-2028",
+      "classification": {
+        "pay_group": "5",
+        "grade": "Pay group 5",
+        "points": null,
+        "job_type": "time-work",
+        "region": null,
+        "experience_level": null
+      },
+      "wage": {
+        "amount": 21.91,
+        "monthly_amount": null,
+        "unit": "EUR_HOUR",
+        "type": "TES_MINIMUM"
+      },
+      "effective_from": "2026-08-01",
+      "effective_until": "2027-06-30",
+      "source_name": "Sähköliitto, STTA and PALTA",
+      "source_url": "https://sahkoliitto.fi/wp-content/uploads/2025/06/Sahkoistys-ja-sahkoasennus_taulukot-ja-lisat-2025-2028.pdf",
+      "notes": "Personal time wage (henkilökohtainen aikapalkka) for pay group 5, TES 8 § A 2 table B, 1 August 2026–30 June 2027. The agreement requires a company-specific personal time wage to be at least this amount. This row is not the basic hourly rate (perustuntipalkka) and it is not the piecework guarantee wage.",
+      "conditions": "Pay group 5, personal time wage.",
+      "last_verified": "2026-12-03",
       "verification_status": "VERIFIED"
     }
   ]

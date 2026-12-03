@@ -6,7 +6,7 @@ import { jobGuides } from "@/lib/jobs";
 import { studentGuides } from "@/lib/students";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const currentDate = new Date("2026-09-29");
+  const currentDate = new Date("2026-12-03");
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
@@ -74,6 +74,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: currentDate,
       changeFrequency: "monthly",
       priority: 0.3,
+    },
+    {
+      url: `${SITE.url}/advertise`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.4,
     },
   ];
 
