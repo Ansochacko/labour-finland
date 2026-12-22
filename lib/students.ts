@@ -15,7 +15,7 @@ export const studentGuides: StudentGuide[] = [
   {
     slug: "part-time-work-rules",
     title: "Working Hours Limits for Students (30h/wk)",
-    metaTitle: "Student Work Hours Finland 2026 — 30h Limit & Aliens Act Rules",
+    metaTitle: "Student Work Hours Finland 2026 — 30h Limit & Aliens Act",
     description:
       "Official rules on student working hours in Finland: 30 hours/week average during term time (Aliens Act § 77), unlimited holiday work, and tax cards.",
     h1: "International Student Working Hours in Finland: Sourced Guide",
@@ -103,7 +103,7 @@ export const studentGuides: StudentGuide[] = [
   {
     slug: "cost-of-living-students",
     title: "Cost of Living for Students in Finland",
-    metaTitle: "Cost of Living in Finland for Students 2026 — Real Budget Guide",
+    metaTitle: "Cost of Living in Finland for Students 2026 — Budget Guide",
     description:
       "Realistic monthly student budgets in Finland: student housing (HOAS/TOAS/TYS €300–€550), €2.95 Kela-subsidized university lunches, transit, and groceries.",
     h1: "Cost of Living for International Students in Finland (2026 Budget)",

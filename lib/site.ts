@@ -83,7 +83,6 @@ export function organizationJsonLd() {
     url: SITE.url,
     logo: absoluteUrl("/assets/icons/mark.svg"),
     description: SITE.description,
-    nonprofitStatus: "NonprofitType",
     knowsAbout: [
       "Finnish collective agreements (TES)",
       "Wages in Finland",

@@ -4,7 +4,7 @@ import { pageMetadata, absoluteUrl, breadcrumbJsonLd } from "@/lib/site";
 import { guides } from "@/lib/guides";
 
 export const metadata = pageMetadata({
-  title: "Working in Finland 2026 — Collective Agreements, Pay & Rights",
+  title: "Working in Finland 2026: Pay, Rights & Collective Agreements",
   description:
     "Plain-language guides to working life in Finland: minimum wage rules, collective agreements (TES), Sunday pay, evening supplements, payslips, and tax cards.",
   path: "/working-in-finland",

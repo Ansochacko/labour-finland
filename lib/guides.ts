@@ -16,7 +16,7 @@ export const guides: Guide[] = [
     title: "Minimum Wage in Finland",
     metaTitle: "Minimum Wage in Finland 2026 — Official TES Pay Floors",
     description:
-      "Does Finland have a minimum wage? Clear explanation of how collective agreements (TES) set binding pay floors across Finnish industries without a statutory rate.",
+      "Does Finland have a minimum wage? How collective agreements (TES) set binding pay floors across Finnish industries without a statutory rate.",
     h1: "Does Finland Have a Minimum Wage?",
     summary:
       "Finland does not have a single universal statutory minimum hourly wage. Instead, legally binding minimum wage levels and employment terms are established through industry-specific collective agreements (työehtosopimus, TES).",

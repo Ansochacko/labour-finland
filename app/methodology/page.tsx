@@ -3,7 +3,7 @@ import { JsonLd } from "@/components/json-ld";
 import { pageMetadata, absoluteUrl, breadcrumbJsonLd } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Verification Methodology — How Labour Finland Checks Wage Data",
+  title: "Methodology — How Labour Finland Checks Wage Data",
   description:
     "SOURCE → DATE → NUMBER → EXPLANATION. The rigorous 6-step editorial standard for verifying Finnish collective agreements and Statistics Finland data.",
   path: "/methodology",
@@ -60,7 +60,10 @@ export default function MethodologyPage() {
           description:
             "The 6-step editorial standard for validating Finnish collective agreements and official earnings statistics.",
           url: absoluteUrl("/methodology"),
-          author: { "@type": "Organization", name: "Labour Finland" },
+          mainEntityOfPage: absoluteUrl("/methodology"),
+          inLanguage: "en",
+          author: { "@type": "Organization", name: "Labour Finland", url: absoluteUrl("/") },
+          publisher: { "@type": "Organization", name: "Labour Finland", url: absoluteUrl("/") },
         }}
       />
 

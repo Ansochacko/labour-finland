@@ -6,7 +6,7 @@ import { studentGuides } from "@/lib/students";
 export const metadata = pageMetadata({
   title: "Students in Finland 2026 — Work Rights, 30h Limit & Jobs",
   description:
-    "Independent practical guide for international students in Finland: 30h/week working hour limits (Aliens Act § 77), tax cards, part-time jobs, living costs, and Migri rules.",
+    "Practical guide for international students in Finland: the 30h/week work limit (Aliens Act § 77), tax cards, part-time jobs, living costs and Migri rules.",
   path: "/students",
 });
 
