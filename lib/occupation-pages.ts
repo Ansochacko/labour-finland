@@ -221,7 +221,7 @@ const pages: Record<string, PageCopy> = {
   "practical-nurse": {
     title: "Practical Nurse Salary in Finland 2026: from €13.20/h",
     description:
-      "€13.20–€29.23/h gross. Private social services TES, Other Finland, from 1 September 2026. Job title does not set the class. Not capital-region or public-sector pay.",
+      "€13.20–€29.23/h gross. Private social services TES, Other Finland, from 1 September 2026. Job title does not set the class. Not capital-region or public pay.",
     h1: "Practical Nurse Salary in Finland (Lähihoitaja)",
     intro:
       "Practical nurse pay in Finland (lähihoitaja) depends on whether employment is in the private sector (e.g. private care homes, home services) or the public sector (Wellbeing Services Counties / Hyvinvointialueet).",
@@ -269,7 +269,7 @@ const pages: Record<string, PageCopy> = {
   barista: {
     title: "Barista Salary in Finland 2026 | Hospitality TES",
     description:
-      "Barista wages in Finland from the PAM Hotel, Restaurant and Leisure Industry collective agreement. Pay groups, experience stages, and shift supplements — a job title does not pick the grade.",
+      "Barista wages in Finland from the PAM Hotel, Restaurant and Leisure Industry collective agreement: pay groups, experience stages and shift supplements.",
     h1: "Barista Salary in Finland",
     intro:
       "Cafe and coffee-bar work in Finland generally follows the Hotel, Restaurant and Leisure Industry Collective Agreement (PAM and MaRa), the same agreement used for restaurant, kitchen, and hotel employees. The job title barista does not by itself select a pay group.",
@@ -315,7 +315,7 @@ const pages: Record<string, PageCopy> = {
     ],
   },
   electrician: {
-    title: "Electrician Salary in Finland 2026 | Electrical Installation TES",
+    title: "Electrician Salary in Finland 2026 | Electrical Sector TES",
     description:
       "Electrician time-wage minima in Finland from the Sähköistys- ja sähköasennusalan TES. Personal time wages for pay groups S–5, 1 August 2026–30 June 2027.",
     h1: "Electrician Salary in Finland (Sähköasentaja)",
@@ -333,7 +333,7 @@ const pages: Record<string, PageCopy> = {
   "care-assistant": {
     title: "Care Assistant Salary in Finland 2026 (Hoiva-avustaja)",
     description:
-      "Care assistant wages in Finland: private social services TES group B minimum (G18B) for Other Finland. Not a practical-nurse scale and not a capital-region table.",
+      "Care assistant wages in Finland: private social services TES group B minimum (G18B) for Other Finland. Not a practical-nurse or capital-region table.",
     h1: "Care Assistant Salary in Finland (Hoiva-avustaja)",
     intro:
       "A care assistant (hoiva-avustaja) is not the same classification as a practical nurse (lähihoitaja). In the private social services collective agreement, hoiva-avustaja is an example task in pay group B. From 1 September 2026 the minimum pay class for that group's basic work is G18B.",

@@ -5,7 +5,7 @@ import { JsonLd } from "@/components/json-ld";
 export const metadata = pageMetadata({
   title: "About Labour Finland — Independent Wage & Working Life Data",
   description:
-    "Labour Finland is an independent wage and working-life information service. Accuracy over completeness. Sourced from Finnish collective agreements and Statistics Finland.",
+    "Labour Finland is an independent wage and working-life information service, sourced from Finnish collective agreements and Statistics Finland.",
   path: "/about",
 });
 

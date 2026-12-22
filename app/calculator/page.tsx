@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CalculatorForm } from "@/components/calculator-form";
+import { CalculatorFormFromQuery } from "@/components/calculator-form-from-query";
 import { JsonLd } from "@/components/json-ld";
 import { calculatorExamples, calculatorPageCopy } from "@/lib/direct-answers";
 import { pageMetadata, absoluteUrl, breadcrumbJsonLd } from "@/lib/site";
@@ -12,21 +12,7 @@ export const metadata = pageMetadata({
   path: "/calculator",
 });
 
-function queryNumber(value: string | undefined, max: number) {
-  if (!value || !/^\d+(\.\d{1,2})?$/.test(value)) return undefined;
-  const parsed = Number(value);
-  if (!Number.isFinite(parsed) || parsed <= 0 || parsed > max) return undefined;
-  return value;
-}
-
-export default async function CalculatorPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ hourly_wage?: string; hours?: string }>;
-}) {
-  const { hourly_wage, hours } = await searchParams;
-  const presetHourly = queryNumber(hourly_wage, 500);
-  const presetHours = queryNumber(hours, 168);
+export default function CalculatorPage() {
   const examples = calculatorExamples();
 
   const crumbs = [
@@ -87,7 +73,7 @@ export default async function CalculatorPage({
 
       {/* Calculator Interactive Form */}
       <div className="mt-10">
-        <CalculatorForm presetHourly={presetHourly} presetHours={presetHours} />
+        <CalculatorFormFromQuery />
       </div>
 
       <section className="mt-14" aria-labelledby="calculator-examples">

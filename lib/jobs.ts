@@ -17,7 +17,7 @@ export const jobGuides: JobGuide[] = [
     title: "How to Find a Job in Finland",
     metaTitle: "How to Find a Job in Finland 2026 — Portals & Hidden Market",
     description:
-      "Comprehensive guide to finding employment in Finland: official job portals (Työmarkkinatori), aggregators, hidden job market (piilotyöpaikat), and English roles.",
+      "Guide to finding a job in Finland: official job portals (Työmarkkinatori), aggregators, the hidden job market (piilotyöpaikat) and English-language roles.",
     h1: "How to Find a Job in Finland: Sourced Guide for Job Seekers",
     summary:
       "Navigating the Finnish employment market requires a dual strategy: monitoring public recruitment registries and actively engaging with the extensive unadvertised hidden job market (piilotyöpaikat).",
@@ -63,7 +63,7 @@ export const jobGuides: JobGuide[] = [
     title: "Finnish CV Template & Format",
     metaTitle: "Finnish CV Format 2026 — Template & Recruitment Standards",
     description:
-      "How to write a Finnish-style CV (ansioluettelo): length, structure, language proficiencies (CEFR), cover letter etiquette, and recruiter expectations in Finland.",
+      "How to write a Finnish-style CV (ansioluettelo): length, structure, language levels (CEFR), cover letter etiquette and what recruiters in Finland expect.",
     h1: "Finnish CV Format and Application Guide (Ansioluettelo)",
     summary:
       "Finnish recruitment culture values modesty, factual precision, and transparent career timelines. A Finnish CV (ansioluettelo) is typically 1–2 pages, strictly factual, and structured around verified competencies.",
@@ -144,7 +144,7 @@ export const jobGuides: JobGuide[] = [
   {
     slug: "understanding-job-offers-finland",
     title: "Understanding Job Offers & Contracts",
-    metaTitle: "Understanding Job Offers in Finland 2026 — Contracts & Trial Periods",
+    metaTitle: "Job Offers in Finland 2026 — Contracts & Trial Periods",
     description:
       "How to evaluate a Finnish employment contract: trial periods (koeaika max 6 months), collective agreement binding terms, working hours, and notice periods.",
     h1: "Understanding Job Offers and Employment Contracts in Finland",

@@ -5,9 +5,9 @@ import { pageMetadata, SITE } from "@/lib/site";
 import { activeOccupations, pageSlug } from "@/lib/dataset";
 
 export const metadata = pageMetadata({
-  title: "Wages in Finland 2026 — Collective Agreement Rates & Salaries",
+  title: "Wages in Finland 2026 — Collective Agreement Pay & Salaries",
   description:
-    "Look up verified collective-agreement (TES) wage scales and Statistics Finland earnings by occupation. Sourced with validity dates, grades, and shift supplements.",
+    "Look up verified collective-agreement (TES) wage scales and Statistics Finland earnings by occupation, with validity dates, grades and shift supplements.",
   path: "/",
 });
 

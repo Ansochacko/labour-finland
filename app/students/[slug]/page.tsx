@@ -67,7 +67,10 @@ export default async function StudentGuidePage({ params }: { params: Promise<{ s
           description: answer?.lead || guide.description,
           ...(answer?.dateModified ? { dateModified: answer.dateModified } : {}),
           url: absoluteUrl(`/students/${guide.slug}`),
-          author: { "@type": "Organization", name: SITE.name },
+          mainEntityOfPage: absoluteUrl(`/students/${guide.slug}`),
+          inLanguage: "en",
+          author: { "@type": "Organization", name: SITE.name, url: SITE.url },
+          publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
         }}
       />
 

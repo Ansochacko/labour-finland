@@ -300,7 +300,7 @@ function nurseAnswer(band: Band): DirectAnswerModel {
   const market = statfinSentence("practical-nurse");
   const estimateSentence = `The published rows do not include a monthly amount. At ${formatEuroAmount(band.min.wage.amount)}/h and 37.5 hours, the salary calculator estimates ${formatEuroAmount(estimate.monthly)} gross a month (hourly × hours × 52 ÷ 12). That estimate is not a TES monthly figure.`;
   const lead = `From ${band.fromLabel}, the published private social services table for Other Finland is ${hourlyRange(band)}. The lowest row is ${rowName(band.min)} at ${formatEuroAmount(band.min.wage.amount)}/h. The highest row is ${rowName(band.max)} at ${formatEuroAmount(band.max.wage.amount)}/h. A practical-nurse job title does not select the pay class. These rows are not used for Helsinki, Espoo, Kauniainen, or Vantaa, and they are not the public-sector SOTE scale. ${estimateSentence}${market ? ` ${market}` : ""}`;
-  const description = `${hourlyRange(band)} gross. Private social services TES, Other Finland, from ${band.fromLabel}. Job title does not set the class. Not capital-region or public-sector pay.`;
+  const description = `${hourlyRange(band)} gross. Private social services TES, Other Finland, from ${band.fromLabel}. Job title does not set the class. Not capital-region or public pay.`;
 
   return withSharedFaqs(
     {

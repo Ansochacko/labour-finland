@@ -48,9 +48,23 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
   const records = engine.eligibleWageRecords(dataset, occupation.id);
   const agreement = records[0] ? engine.getAgreement(dataset, records[0].agreement_id) : null;
   const statfin = statfinFor(occupation.id);
-  const related = activeOccupations()
-    .filter((item) => item.sector === occupation.sector && item.id !== occupation.id)
-    .slice(0, 4);
+  // Rotate from the current occupation so every page receives related links,
+  // then top up from other sectors when a sector has fewer than four pages.
+  const allOccupations = activeOccupations();
+  const occupationIndex = allOccupations.findIndex((item) => item.id === occupation.id);
+  const rotated = [
+    ...allOccupations.slice(occupationIndex + 1),
+    ...allOccupations.slice(0, Math.max(occupationIndex, 0)),
+  ].filter((item) => item.id !== occupation.id);
+  const sameSector = rotated.filter((item) => item.sector === occupation.sector);
+  const related = [
+    ...sameSector,
+    ...rotated.filter((item) => item.sector !== occupation.sector),
+  ].slice(0, 4);
+  const relatedHeading =
+    sameSector.length >= related.length
+      ? `Related Occupations in ${occupation.sector.replace(/-/g, " ")}`
+      : "Related occupation pay scales";
 
   const crumbs = [
     { name: "Home", href: "/" },
@@ -319,7 +333,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
       {related.length ? (
         <section className="mt-16 border-t border-line pt-10">
           <h2 className="font-serif text-2xl font-semibold text-ink">
-            Related Occupations in {occupation.sector.replace(/-/g, " ")}
+            {relatedHeading}
           </h2>
           <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {related.map((item) => (

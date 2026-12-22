@@ -55,7 +55,10 @@ export default async function JobGuidePage({ params }: { params: Promise<{ slug:
           headline: guide.h1,
           description: guide.description,
           url: absoluteUrl(`/jobs/${guide.slug}`),
-          author: { "@type": "Organization", name: SITE.name },
+          mainEntityOfPage: absoluteUrl(`/jobs/${guide.slug}`),
+          inLanguage: "en",
+          author: { "@type": "Organization", name: SITE.name, url: SITE.url },
+          publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
         }}
       />
 

@@ -1,23 +1,18 @@
 import Link from "next/link";
-import { WageLookup } from "@/components/wage-lookup";
+import { WageLookupFromQuery } from "@/components/wage-lookup-from-query";
 import { JsonLd } from "@/components/json-ld";
 import { pageMetadata, absoluteUrl, breadcrumbJsonLd } from "@/lib/site";
 import { activeOccupations, getDataset, engine, pageSlug } from "@/lib/dataset";
 import { directoryGroups, occupationPageCopy } from "@/lib/occupation-pages";
 
 export const metadata = pageMetadata({
-  title: "Wages in Finland by Occupation 2026 — Collective Agreement Directory",
+  title: "Wages in Finland by Occupation 2026 — Collective Agreements",
   description:
     "Explore Finnish collective-agreement wage scales by occupation, including cleaning, hospitality, care, bus and truck driving, electrical work, retail, and IT.",
   path: "/wages",
 });
 
-export default async function WagesPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ q?: string }>;
-}) {
-  const { q = "" } = await searchParams;
+export default function WagesPage() {
   const dataset = getDataset();
   const occupations = activeOccupations();
 
@@ -72,7 +67,7 @@ export default async function WagesPage({
 
       {/* Search Bar */}
       <div className="mt-10">
-        <WageLookup initialQuery={q} />
+        <WageLookupFromQuery />
       </div>
 
       {/* Directory grouped by sectors */}
