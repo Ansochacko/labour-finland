@@ -4,7 +4,7 @@ export function HouseAds() {
     <aside aria-label="Advertising" className="my-4 grid gap-2 md:grid-cols-[minmax(0,1fr)_240px]">
       <div className="flex items-center gap-4 p-3 rounded-xl border border-line bg-paper-subtle">
         <a className="block w-24 shrink-0" href="/ads/acrior-ad.mp4" target="_blank" rel="sponsored noopener">
-          <img src="/ads/acrior-watch.jpg" width="192" height="284" alt="Watch the Acrior video, 16 seconds" className="block h-auto w-full rounded-lg" />
+          <img src="/ads/acrior-watch.jpg" width="192" height="284" alt="Watch the Acrior video, 18 seconds" className="block h-auto w-full rounded-lg" />
         </a>
         <div className="min-w-0">
           <p className="text-[11px] font-bold uppercase tracking-wider text-muted">Advertisement</p>
