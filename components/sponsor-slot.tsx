@@ -1,12 +1,13 @@
+import { HouseAds } from "@/components/house-ads";
 import { sponsorPlacement } from "@/lib/sponsor";
 
 /**
- * Labelled sponsor placement. Renders nothing until a sponsor is configured.
+ * Labelled sponsor placement. Shows the house ad and two open spots until a sponsor is configured.
  * Place it outside sourced wage tables, statistics cards, and citation boxes.
  */
 export function SponsorSlot({ slot }: { slot: string }) {
   const sponsor = sponsorPlacement(slot);
-  if (!sponsor) return null;
+  if (!sponsor) return <HouseAds />;
 
   return (
     <aside aria-label="Advertisement" data-sponsor-slot={sponsor.slot} className="my-10">
