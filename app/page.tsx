@@ -16,6 +16,9 @@ export default function HomePage() {
 
   return (
     <main id="main">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <SponsorSlot slot="home-top" />
+      </div>
       {/* Editorial Hero Section */}
       <section className="mx-auto max-w-6xl px-4 pt-14 pb-10 sm:px-6 lg:pt-20 lg:pb-16">
         <div className="max-w-3xl">
@@ -145,7 +148,6 @@ export default function HomePage() {
             </span>
           </div>
         </div>
-      <SponsorSlot slot="home-after-trust" />
       </section>
     </main>
   );

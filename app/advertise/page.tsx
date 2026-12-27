@@ -89,7 +89,7 @@ export default function AdvertisePage() {
       <section className="mt-10 rounded-2xl border border-line bg-paper-subtle p-6 sm:p-7">
         <h2 className="font-serif text-2xl font-semibold text-ink">Two ad spots are open</h2>
         <p className="mt-3 text-sm text-muted leading-relaxed">
-          The home page and the wage pages show an advertisement for Operor, a business with the same owner as this site, and two open spots marked “Your ad here”. To replace them with a paid sponsor, the site owner sets these environment variables and redeploys:
+          The top of the home page and of the wage pages shows an advertisement for Operor, a business with the same owner as this site, and two open spots marked “Your ad here”. To replace them with a paid sponsor, the site owner sets these environment variables and redeploys:
         </p>
         <ul className="mt-4 space-y-2 font-mono text-xs text-ink">
           <li>NEXT_PUBLIC_SPONSOR_ENABLED=true</li>
@@ -100,7 +100,7 @@ export default function AdvertisePage() {
           <span className="font-mono text-xs text-ink">NEXT_PUBLIC_SPONSOR_TEXT</span> is optional supporting copy. If any required value is missing, or the link is not an http(s) URL, the slot keeps showing the Operor advertisement and the open spots.
         </p>
         <p className="mt-4 text-sm text-muted leading-relaxed">
-          Each open spot costs $80. To book one, message the site owner through the{" "}
+          Each open spot costs $80 for 1 month. To book one, message the site owner through the{" "}
           <a href="https://www.linkedin.com/company/operor-it" target="_blank" rel="noopener noreferrer" className="font-semibold text-accent underline">
             Operor page on LinkedIn
           </a>

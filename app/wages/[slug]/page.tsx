@@ -75,7 +75,8 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
   const primaryRate = records[0]?.wage.amount;
 
   return (
-    <main id="main" className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <main id="main" className="mx-auto max-w-6xl px-4 pt-4 pb-12 sm:px-6">
+      <SponsorSlot slot="occupation-top" />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
       <JsonLd
         data={{
@@ -307,8 +308,6 @@ export default async function OccupationPage({ params }: { params: Promise<{ slu
           </div>
         </section>
       ) : null}
-
-      <SponsorSlot slot="occupation-after-sources" />
 
       {/* Interactive Grade Lookup Tool */}
       <section className="mt-14">
